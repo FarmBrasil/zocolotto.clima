@@ -18,20 +18,14 @@ except ImportError:
 # ============================================================================
 # --- CONFIGURAÇÃO DO CLIENTE (CLAYTON) ---
 # ============================================================================
-CLIENTE_ID = 92088 
-CLIENTE_NOME = "Clayton Sheiki Tessaro" 
+CLIENTE_ID = 2303865 
+CLIENTE_NOME = "Marino Zocolotto" 
 ESTACOES_DO_CLIENTE = [
-    {'name': 'Santa Ernestina T05', 'id_estacao': '80977', 'latitude': -12.4756, 'longitude': -55.6867},
-    {'name': 'Santa Ernestina T07', 'id_estacao': '80985', 'latitude': -12.4168, 'longitude': -55.7401},
-    {'name': 'Santa Ernestina T04', 'id_estacao': '80986', 'latitude': -12.4778, 'longitude': -55.7003},
-    {'name': 'Santa Ernestina T12', 'id_estacao': '80984', 'latitude': -12.4005, 'longitude': -55.7182},
-    {'name': 'Santa Ernestina', 'id_estacao': '39266', 'latitude': -12.4048, 'longitude': -55.740738},
-    {'name': 'Santa Ernestina T03', 'id_estacao': '37191', 'latitude': -12.496, 'longitude': -55.6931},
-    {'name': 'Santa Ernestina T13', 'id_estacao': '59504', 'latitude': -12.3868, 'longitude': -55.7189},
-    {'name': 'Santa Ernestina T11', 'id_estacao': '65610', 'latitude': -12.4196, 'longitude': -55.7304},
+    {'name': 'Sede', 'id_estacao': '59232', 'latitude': -12.1400, 'longitude': -55.2399},
+    {'name': 'Mathias', 'id_estacao': '59277', 'latitude': -12.2672, 'longitude': -55.2454},
+    {'name': 'tartaruga', 'id_estacao': '65560', 'latitude': -12.4137, 'longitude': -55.1136},
 ]
-ANOS_DE_HISTORICO = 1
-
+ANOS_DE_HISTORICO = 4
 # ============================================================================
 
 class RelatorioClimaCompleto:
